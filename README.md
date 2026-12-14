@@ -1,19 +1,19 @@
-<div align="center">
+<p align="center"><img src="assets/header.svg" width="100%" alt="To-Do App — A full-stack task manager with a to-do list, a ticket system and PWA support." /></p>
 
-# ✅ To-Do App
+<div align="center">
 
 **A full-stack task manager with a to-do list, a ticket system and PWA support.**
 
 <br/>
 
-<img src="https://img.shields.io/badge/React-1e293b?style=for-the-badge&logo=react&logoColor=38bdf8" alt="React" />
-<img src="https://img.shields.io/badge/Vite-1e293b?style=for-the-badge&logo=vite&logoColor=38bdf8" alt="Vite" />
-<img src="https://img.shields.io/badge/Flask-1e293b?style=for-the-badge&logo=flask&logoColor=38bdf8" alt="Flask" />
-<img src="https://img.shields.io/badge/PWA-1e293b?style=for-the-badge&logo=pwa&logoColor=38bdf8" alt="PWA" />
+<img src="https://img.shields.io/badge/React-ea580c?style=for-the-badge&logo=react&logoColor=fff7ed" alt="React" />
+<img src="https://img.shields.io/badge/Vite-ea580c?style=for-the-badge&logo=vite&logoColor=fff7ed" alt="Vite" />
+<img src="https://img.shields.io/badge/Flask-ea580c?style=for-the-badge&logo=flask&logoColor=fff7ed" alt="Flask" />
+<img src="https://img.shields.io/badge/PWA-ea580c?style=for-the-badge&logo=pwa&logoColor=fff7ed" alt="PWA" />
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## ✨ Features
 
@@ -23,6 +23,8 @@
 - React + Tailwind front end talking to a Python (Flask) API
 
 ---
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Getting started
 
@@ -46,22 +48,12 @@ Both are set up to deploy on Vercel (`vercel.json` in each).
 
 ---
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,python,flask&theme=dark" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,python,flask&theme=light" alt="Stack" />
 </p>
----
 
-<div align="center">
-
-<sub>Built by <b>Bhikan Deshmukh</b> — AI agents · e-commerce automation · dashboards · apps</sub>
-
-<br/><br/>
-
-<a href="mailto:thebhikandeshmukh@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/bhikanbeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-<a href="https://t.me/bhikan_deshmukh"><img src="https://img.shields.io/badge/Telegram-1e293b?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
-<a href="https://github.com/bhikandeshmukh"><img src="https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
-
-</div>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="" /></p>
